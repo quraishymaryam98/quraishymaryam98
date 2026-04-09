@@ -1,16 +1,21 @@
-## Hi there 👋
+# 📊 Data Science Project
 
-<!--
-**quraishymaryam98/quraishymaryam98** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+A complete beginner-friendly Data Science project template to demonstrate the end-to-end workflow used by a Data Science Engineer.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Overview
+
+This project covers the full data science lifecycle:
+
+- 📥 Data Collection
+- 🧹 Data Cleaning & Preprocessing
+- 📊 Exploratory Data Analysis (EDA)
+- 🧠 Feature Engineering
+- 🤖 Machine Learning Model Building
+- 📈 Model Evaluation
+- 🚀 Deployment (Optional)
+
+---
+
+## 📁 Project Structure
